@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leadx India | Performance-Based Qualified Lead Partnership</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        canvas: '#FAF9F6',
+                        sand: '#F3EFEA',
+                        ink: '#141B18',
+                        forest: '#1B3B2B',
+                        gold: '#B58938',
+                        goldSoft: '#F6EEDF',
+                        slateText: '#4A5550',
+                        borderWarm: '#E5DFD5'
+                    },
+                    animation: {
+                        'flow-dash': 'flowDash 2s linear infinite',
+                        'pulse-ring': 'pulseRing 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float-slow': 'floatSlow 5s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        flowDash: {
+                            '0%': { strokeDashoffset: '24' },
+                            '100%': { strokeDashoffset: '0' },
+                        },
+                        pulseRing: {
+                            '0%, 100%': { transform: 'scale(1)', opacity: '0.8' },
+                            '50%': { transform: 'scale(1.15)', opacity: '0.3' },
+                        },
+                        floatSlow: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF9F6;
+            color: #141B18;
+            overflow-x: hidden;
+        }
+        /* Subtle Architectural Blueprint Grid */
+        .bg-architectural {
+            background-image: 
+                linear-gradient(to right, rgba(20, 27, 24, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(20, 27, 24, 0.035) 1px, transparent 1px);
+            background-size: 48px 48px;
+        }
+        .elevated-card {
+            background: #FFFFFF;
+            border: 1px solid #E5DFD5;
+            box-shadow: 0 12px 32px -8px rgba(20, 27, 24, 0.06), 0 2px 6px -1px rgba(20, 27, 24, 0.03);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+        }
+        .elevated-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -12px rgba(20, 27, 24, 0.1), 0 4px 12px -2px rgba(181, 137, 56, 0.08);
+            border-color: #B58938;
+        }
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Animated Data Packet on Funnel Line */
+        @keyframes travelDown {
+            0% { top: 0%; opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+        .data-pulse {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 8px;
+            height: 8px;
+            border-radius: 9999px;
+            background: #B58938;
+            box-shadow: 0 0 10px #B58938;
+            animation: travelDown 2.2s infinite ease-in-out;
+        }
+        /* Custom Range Slider */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #1B3B2B;
+            border: 3px solid #B58938;
+            cursor: pointer;
+            margin-top: -7px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: #E5DFD5;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold/20 selection:text-ink">
+
+    <!-- STICKY EXECUTIVE NAVIGATION (SPACIOUS & UNCLUTTERED) -->
+    <nav class="sticky top-0 z-50 bg-canvas/95 backdrop-blur-md border-b border-borderWarm">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 h-20 flex items-center justify-between gap-8">
+            <!-- Brand Identity matching Proposal Emblem -->
+            <a href="#" class="flex items-center space-x-3.5 group shrink-0">
+                <div class="w-11 h-11 rounded-2xl bg-forest text-white flex items-center justify-center shadow-sm group-hover:bg-ink transition-colors relative overflow-hidden">
+                    <!-- Custom Sharp Geometric X Mark matching Proposal -->
+                    <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 6L16 16L7 26H11.5L18.25 18.5L25 26H29.5L20.5 16L29.5 6H25L18.25 13.5L11.5 6H7Z" fill="currentColor"/>
+                        <path d="M5 10L10.5 16L5 22" stroke="#B58938" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="leading-none">
+                    <div class="flex items-center space-x-1.5">
+                        <span class="font-display font-extrabold text-xl tracking-tight text-ink">LEADX</span>
+                        <span class="font-display font-extrabold text-xl tracking-tight text-gold">INDIA</span>
+                    </div>
+                    <span class="block text-[10px] font-semibold uppercase tracking-[0.18em] text-slateText mt-1">Appshree Ventures Pvt. Ltd.</span>
+                </div>
+            </a>
+
+            <!-- Spacious Navigation Links -->
+            <div class="hidden xl:flex items-center space-x-10 text-sm font-medium text-slateText">
+                <a href="#problem-solution" class="hover:text-ink transition-colors py-1">Why Leadx</a>
+                <a href="#operating-funnel" class="hover:text-ink transition-colors py-1">Operating Funnel</a>
+                <a href="#qualification-matrix" class="hover:text-ink transition-colors py-1">Quality Standards</a>
+                <a href="#industries" class="hover:text-ink transition-colors py-1">Industries</a>
+                <a href="#partnership-terms" class="hover:text-ink transition-colors py-1">Governance</a>
+            </div>
+
+            <!-- Clean Action Group -->
+            <div class="flex items-center space-x-4 shrink-0">
+                <button onclick="toggleFullScreen()" title="Fullscreen Presentation Mode" class="hidden sm:inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-ink bg-white hover:bg-sand border border-borderWarm transition-all">
+                    <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-gold"></i>
+                    <span>Present</span>
+                </button>
+                <a href="#contact-form" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-forest text-white hover:bg-ink shadow-sm transition-all inline-flex items-center space-x-2">
+                    <span>Start Pilot</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-gold"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION: EXECUTIVE PRESENTATION COVER -->
+    <header class="relative bg-architectural pt-14 pb-20 lg:pt-20 lg:pb-28 border-b border-borderWarm overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Left Editorial Pitch Copy -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2.5 px-3.5 py-1.5 rounded-full bg-goldSoft border border-gold/30 text-ink text-xs font-semibold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                        <span>PERFORMANCE-BASED QUALIFIED LEAD PARTNERSHIP</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] text-ink leading-[1.12] tracking-tight">
+                        From Raw Digital Inquiry to <span class="font-serif italic font-semibold text-gold">Sales-Ready</span> Opportunity.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slateText leading-relaxed max-w-2xl">
+                        We bridge the gap between ad clicks and closed revenue. Leadx India combines precision media buying, instant human voice counselling, automated WhatsApp engagement, and AI intent scoring—so your sales team only meets verified, budget-aligned prospects.
+                    </p>
+
+                    <!-- Core Commercial Pillars (Zero Rupee Pricing) -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-2 max-w-xl">
+                        <div class="p-4 rounded-2xl bg-white border border-borderWarm shadow-sm">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-forest">Zero</div>
+                            <div class="text-xs font-medium text-slateText mt-0.5">Monthly Service Retainer</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white border border-borderWarm shadow-sm">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-gold">0%</div>
+                            <div class="text-xs font-medium text-slateText mt-0.5">Sales Commission</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white border border-borderWarm shadow-sm">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-ink">100%</div>
+                            <div class="text-xs font-medium text-slateText mt-0.5">Outcome-Aligned Billing</div>
+                        </div>
+                    </div>
+
+                    <div class="pt-3 flex flex-wrap items-center gap-4">
+                        <a href="#operating-funnel" class="px-6 py-3.5 rounded-xl bg-forest text-white font-semibold text-sm hover:bg-ink transition-all shadow-lg shadow-forest/15 flex items-center space-x-2">
+                            <span>Explore the 5-Step Architecture</span>
+                            <i data-lucide="arrow-down" class="w-4 h-4 text-gold"></i>
+                        </a>
+                        <a href="#contact-form" class="px-6 py-3.5 rounded-xl bg-white text-ink border border-borderWarm font-semibold text-sm hover:border-gold transition-all">
+                            Request Industry Blueprint
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Integrated Live Infographic Visual -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white rounded-3xl p-6 sm:p-8 border border-borderWarm shadow-2xl shadow-ink/5 animate-float-slow">
+                        <!-- Top Card Header -->
+                        <div class="flex items-center justify-between pb-4 mb-5 border-b border-borderWarm">
+                            <div>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Live Conversion Engine</span>
+                                <h3 class="font-display font-bold text-base text-ink">Leadx Filtration Architecture</h3>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200 text-[11px] font-bold">
+                                Active Verification
+                            </span>
+                        </div>
+
+                        <!-- Animated SVG + HTML Integrated Graphic -->
+                        <div class="space-y-3 relative">
+                            <!-- Input Nodes with Authentic Brand Logos -->
+                            <div class="grid grid-cols-3 gap-2.5 text-center">
+                                <div class="p-3 rounded-xl bg-sand/80 border border-borderWarm">
+                                    <div class="w-8 h-8 rounded-lg bg-white border border-borderWarm flex items-center justify-center mx-auto mb-1.5 shadow-2xs">
+                                        <!-- Authentic Meta Infinity Mark -->
+                                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M6.9 6C4.2 6 2 8.2 2 11.2C2 14.3 4.2 16.5 6.8 16.5C8.5 16.5 9.8 15.6 11.4 13.1L12 12.1L12.6 13.1C14.2 15.6 15.5 16.5 17.2 16.5C19.8 16.5 22 14.3 22 11.2C22 8.2 19.8 6 17.1 6C15.3 6 13.9 7.1 12.3 9.7L12 10.2L11.7 9.7C10.1 7.1 8.7 6 6.9 6ZM6.9 8.1C7.9 8.1 8.8 8.8 10.1 10.9L10.7 11.9L10.1 12.9C8.9 14.7 8 15.4 6.8 15.4C5.2 15.4 4.1 13.8 4.1 11.2C4.1 9.2 5.3 8.1 6.9 8.1ZM17.1 8.1C18.7 8.1 19.9 9.2 19.9 11.2C19.9 13.8 18.8 15.4 17.2 15.4C16 15.4 15.1 14.7 13.9 12.9L13.3 11.9L13.9 10.9C15.2 8.8 16.1 8.1 17.1 8.1Z" fill="#0668E1"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-[11px] font-bold text-ink block">Meta Ads</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-sand/80 border border-borderWarm">
+                                    <div class="w-8 h-8 rounded-lg bg-white border border-borderWarm flex items-center justify-center mx-auto mb-1.5 shadow-2xs">
+                                        <!-- Authentic Google Multi-Color G Mark -->
+                                        <svg class="w-4 h-4" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                                        </svg>
+                                    </div>
+                                    <span class="text-[11px] font-bold text-ink block">Google Ads</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-sand/80 border border-borderWarm">
+                                    <div class="w-8 h-8 rounded-lg bg-white border border-borderWarm flex items-center justify-center mx-auto mb-1.5 shadow-2xs">
+                                        <i data-lucide="compass" class="w-4 h-4 text-forest"></i>
+                                    </div>
+                                    <span class="text-[11px] font-bold text-ink block">Portals</span>
+                                </div>
+                            </div>
+
+                            <!-- Animated Connector -->
+                            <div class="h-7 relative flex justify-center">
+                                <div class="w-0.5 h-full bg-borderWarm relative overflow-hidden">
+                                    <div class="data-pulse"></div>
+                                </div>
+                            </div>
+
+                            <!-- Middle Engine Box -->
+                            <div class="p-4 rounded-2xl bg-forest text-white relative overflow-hidden">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-xs font-bold tracking-wider uppercase text-gold">Leadx Qualification Core</span>
+                                    <i data-lucide="sliders-horizontal" class="w-4 h-4 text-gold"></i>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2.5 text-center">
+                                    <div class="bg-white/10 rounded-xl p-2.5 border border-white/10">
+                                        <i data-lucide="headset" class="w-4 h-4 text-gold mx-auto mb-1"></i>
+                                        <span class="text-[10px] font-semibold block">Voice Call</span>
+                                    </div>
+                                    <div class="bg-white/10 rounded-xl p-2.5 border border-white/10">
+                                        <!-- Authentic WhatsApp Glyph -->
+                                        <svg class="w-4 h-4 mx-auto mb-1" viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/>
+                                        </svg>
+                                        <span class="text-[10px] font-semibold block">WhatsApp</span>
+                                    </div>
+                                    <div class="bg-white/10 rounded-xl p-2.5 border border-white/10">
+                                        <i data-lucide="cpu" class="w-4 h-4 text-gold mx-auto mb-1"></i>
+                                        <span class="text-[10px] font-semibold block">AI + Audit</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Animated Connector -->
+                            <div class="h-7 relative flex justify-center">
+                                <div class="w-0.5 h-full bg-borderWarm relative overflow-hidden">
+                                    <div class="data-pulse" style="animation-delay: 1.1s;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Output Triage -->
+                            <div class="grid grid-cols-3 gap-2">
+                                <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-center">
+                                    <span class="text-[10px] font-extrabold text-emerald-900 block">HOT LEAD</span>
+                                    <span class="text-[9px] text-emerald-700 font-medium">High Intent • Billable</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-goldSoft border border-gold/30 text-center">
+                                    <span class="text-[10px] font-extrabold text-ink block">WARM LEAD</span>
+                                    <span class="text-[9px] text-slateText font-medium">If Opted-In</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-slate-100 border border-slate-200 text-center">
+                                    <span class="text-[10px] font-extrabold text-slate-600 block">FILTERED OUT</span>
+                                    <span class="text-[9px] text-slate-500 font-medium">Zero Fee</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: WHY LEADX INDIA VS. STANDARD RAW ADS -->
+    <section id="problem-solution" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">The Strategic Advantage</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink mt-2 mb-4">
+                    Why Running Standard Meta & Google Ads Alone Leaks Budget
+                </h2>
+                <p class="text-slateText text-base sm:text-lg leading-relaxed">
+                    A submitted ad form is not a customer. When businesses run raw ad campaigns without instant voice qualification, over 65% of media spend is wasted chasing unverified numbers, window shoppers, and out-of-budget clicks.
+                </p>
+            </div>
+
+            <!-- Side-by-Side Architectural Comparison -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12 reveal">
+                <!-- Left: Standard Raw Ads -->
+                <div class="rounded-3xl p-7 sm:p-9 bg-sand/70 border border-borderWarm">
+                    <div class="flex items-center justify-between pb-5 mb-6 border-b border-borderWarm">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-xl bg-red-100 text-red-700 flex items-center justify-center">
+                                <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-lg text-ink">Standard Raw Ad Campaigns</h3>
+                                <p class="text-xs text-slateText">Unfiltered Traffic & Agency Retainers</p>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full bg-red-100/80 text-red-800 text-[11px] font-bold">High Leakage</span>
+                    </div>
+
+                    <ul class="space-y-4 text-sm text-slateText">
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">Pay for Junk & Duplicates:</strong> Ad platforms charge per click or raw form fill—even when numbers are fake, unreachable, or repeated.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">Delayed Follow-Ups Kill Intent:</strong> Without calling within the first 5 minutes, prospect interest drops by over 70%.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">Sales Team Burnout:</strong> Closers waste hours dialing cold leads instead of conducting high-value consultations or site visits.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">Fixed Agency Retainers:</strong> Traditional agencies charge fixed monthly management fees regardless of lead quality.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right: Leadx India Optimized Engine -->
+                <div class="rounded-3xl p-7 sm:p-9 bg-white border-2 border-forest shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 px-4 py-1.5 bg-forest text-gold text-[11px] font-extrabold uppercase tracking-wider rounded-bl-2xl">
+                        Optimized Architecture
+                    </div>
+                    <div class="flex items-center space-x-3 pb-5 mb-6 border-b border-borderWarm">
+                        <div class="w-10 h-10 rounded-xl bg-forest text-gold flex items-center justify-center">
+                            <i data-lucide="shield-check" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-ink">Leadx India Qualified Engine</h3>
+                            <p class="text-xs text-forest font-medium">AI + Human Voice Verified Pipeline</p>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-4 text-sm text-slateText">
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-forest shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">Zero Fee on Junk & Duplicates:</strong> Invalid, cold, unreachable, and duplicate enquiries are automatically filtered at zero service charge.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-forest shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">Instant Voice + WhatsApp Counselling:</strong> Every prospect is called, briefed on approved pricing, and sent official brochures on WhatsApp.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-forest shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">AI Scoring + Human Quality Audit:</strong> Hot leads undergo mandatory human verification before reaching your sales team.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-forest shrink-0 mt-0.5"></i>
+                            <span><strong class="text-ink">Pay Only for Verified Outcomes:</strong> No monthly management fee and 0% sales commission—only a customized setup and agreed per-qualified-lead rate.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Interactive Sales Bandwidth Simulator (Zero Rupee Amounts) -->
+            <div class="elevated-card rounded-3xl p-7 sm:p-10 bg-white reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold">Interactive Efficiency Simulator</span>
+                        <h3 class="font-display font-bold text-2xl text-ink">See How Much Sales Bandwidth Leadx Saves</h3>
+                        <p class="text-sm text-slateText">
+                            Adjust your monthly raw ad enquiry volume to see how many non-billable records Leadx filters out before your sales team ever picks up the phone.
+                        </p>
+                        <div class="pt-2">
+                            <div class="flex justify-between text-xs font-bold text-ink mb-2">
+                                <span>Monthly Raw Ad Enquiries</span>
+                                <span id="enquiryVal" class="text-forest text-sm">500 Enquiries</span>
+                            </div>
+                            <input type="range" id="enquirySlider" min="100" max="2000" step="50" value="500" class="w-full">
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="p-5 rounded-2xl bg-sand border border-borderWarm text-center">
+                            <div id="junkFiltered" class="font-display font-extrabold text-2xl sm:text-3xl text-red-700">325</div>
+                            <div class="text-xs font-semibold text-ink mt-1">Junk / Cold Blocked</div>
+                            <div class="text-[11px] text-slateText mt-0.5">Zero service fee charged</div>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-goldSoft border border-gold/30 text-center">
+                            <div id="hoursSaved" class="font-display font-extrabold text-2xl sm:text-3xl text-gold">108 Hrs</div>
+                            <div class="text-xs font-semibold text-ink mt-1">Sales Hours Saved</div>
+                            <div class="text-[11px] text-slateText mt-0.5">Redirected to closures</div>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-forest text-white text-center">
+                            <div id="qualifiedPipeline" class="font-display font-extrabold text-2xl sm:text-3xl text-gold">175 Leads</div>
+                            <div class="text-xs font-semibold text-white mt-1">Verified Pipeline</div>
+                            <div class="text-[11px] text-emerald-200 mt-0.5">100% contacted & scored</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LIVE END-TO-END LEAD JOURNEY WALKTHROUGH -->
+            <div class="mt-16 rounded-3xl bg-white border border-borderWarm shadow-xl overflow-hidden reveal">
+                <div class="bg-forest text-white px-6 sm:px-10 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 text-gold text-[11px] font-bold uppercase tracking-widest mb-1">
+                            <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                            <span>Live Journey Walkthrough</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl">How One Raw Instagram Click Becomes a Verified Hot Lead</h3>
+                    </div>
+                    <button onclick="replayJourneyHighlight()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold text-white border border-white/15 transition-all inline-flex items-center space-x-2 self-start sm:self-center">
+                        <i data-lucide="play-circle" class="w-4 h-4 text-gold"></i>
+                        <span>Simulate Live Flow</span>
+                    </button>
+                </div>
+
+                <div class="p-6 sm:p-10">
+                    <!-- 4-Stage Visual Storyboard -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 mb-8">
+                        
+                        <!-- Step A: Instagram Ad & Meta Form -->
+                        <div id="journey-step-1" class="journey-card rounded-2xl p-5 bg-canvas border border-borderWarm transition-all duration-500 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-[#0668E1]/10 text-[#0668E1] text-[10px] font-extrabold uppercase">Step 01 • Meta Capture</span>
+                                    <!-- Meta Logo -->
+                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6.9 6C4.2 6 2 8.2 2 11.2C2 14.3 4.2 16.5 6.8 16.5C8.5 16.5 9.8 15.6 11.4 13.1L12 12.1L12.6 13.1C14.2 15.6 15.5 16.5 17.2 16.5C19.8 16.5 22 14.3 22 11.2C22 8.2 19.8 6 17.1 6C15.3 6 13.9 7.1 12.3 9.7L12 10.2L11.7 9.7C10.1 7.1 8.7 6 6.9 6ZM6.9 8.1C7.9 8.1 8.8 8.8 10.1 10.9L10.7 11.9L10.1 12.9C8.9 14.7 8 15.4 6.8 15.4C5.2 15.4 4.1 13.8 4.1 11.2C4.1 9.2 5.3 8.1 6.9 8.1ZM17.1 8.1C18.7 8.1 19.9 9.2 19.9 11.2C19.9 13.8 18.8 15.4 17.2 15.4C16 15.4 15.1 14.7 13.9 12.9L13.3 11.9L13.9 10.9C15.2 8.8 16.1 8.1 17.1 8.1Z" fill="#0668E1"/>
+                                    </svg>
+                                </div>
+                                <h4 class="font-display font-bold text-sm text-ink mb-1.5">Instagram Ad & Instant Form</h4>
+                                <p class="text-xs text-slateText leading-relaxed mb-3">
+                                    Prospect <strong class="text-ink">Aarav Verma</strong> sees a sponsored Instagram reel, taps <em>Learn More</em>, and submits the Meta Instant Form.
+                                </p>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white border border-borderWarm text-[11px] space-y-1">
+                                <div class="flex justify-between"><span class="text-slateText">Source:</span><span class="font-bold text-ink">Instagram Reel Ad</span></div>
+                                <div class="flex justify-between"><span class="text-slateText">CRM Sync:</span><span class="font-bold text-emerald-700">Captured in 1.2s</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Step B: Voice Agent Call + Interactive Playable Audio -->
+                        <div id="journey-step-2" class="journey-card rounded-2xl p-5 bg-canvas border border-borderWarm transition-all duration-500 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-goldSoft text-gold text-[10px] font-extrabold uppercase">Step 02 • Voice Call</span>
+                                    <i data-lucide="headset" class="w-4 h-4 text-gold"></i>
+                                </div>
+                                <h4 class="font-display font-bold text-sm text-ink mb-1.5">Instant Voice Counselling</h4>
+                                <p class="text-xs text-slateText leading-relaxed mb-3">
+                                    Leadx Voice Agent calls within 30 seconds, explains approved pricing, and confirms timeline & budget fit.
+                                </p>
+                            </div>
+
+                            <!-- Interactive Dummy Call Audio Player (Developer can drop custom MP3 src inside audio tag) -->
+                            <div class="p-3 rounded-xl bg-forest text-white">
+                                <div class="flex items-center justify-between mb-2">
+                                    <button type="button" onclick="toggleCallAudio()" id="audioPlayBtn" class="flex items-center space-x-2 text-xs font-bold text-gold hover:text-white transition-colors">
+                                        <i data-lucide="play" id="audioPlayIcon" class="w-4 h-4 fill-current"></i>
+                                        <span id="audioPlayLabel">Play Call Sample</span>
+                                    </button>
+                                    <span id="audioTimer" class="text-[10px] font-mono text-emerald-200">00:00 / 00:18</span>
+                                </div>
+                                <!-- Animated Waveform Bars -->
+                                <div id="waveformBars" class="flex items-end justify-between h-5 gap-0.5 px-0.5">
+                                    <span class="w-1 bg-gold/60 rounded-full h-2 transition-all"></span>
+                                    <span class="w-1 bg-gold rounded-full h-4 transition-all"></span>
+                                    <span class="w-1 bg-gold/70 rounded-full h-3 transition-all"></span>
+                                    <span class="w-1 bg-gold rounded-full h-5 transition-all"></span>
+                                    <span class="w-1 bg-gold/60 rounded-full h-2.5 transition-all"></span>
+                                    <span class="w-1 bg-gold rounded-full h-4 transition-all"></span>
+                                    <span class="w-1 bg-gold/80 rounded-full h-3.5 transition-all"></span>
+                                    <span class="w-1 bg-gold rounded-full h-5 transition-all"></span>
+                                    <span class="w-1 bg-gold/60 rounded-full h-2 transition-all"></span>
+                                    <span class="w-1 bg-gold rounded-full h-3.5 transition-all"></span>
+                                    <span class="w-1 bg-gold/70 rounded-full h-4 transition-all"></span>
+                                    <span class="w-1 bg-gold rounded-full h-2.5 transition-all"></span>
+                                </div>
+                                <!-- Developer Hook: Add src="your-dummy-call.mp3" to use an actual recording; falls back to live WebAudio simulation if no src is set -->
+                                <audio id="dummyCallAudio" preload="none"></audio>
+                            </div>
+                        </div>
+
+                        <!-- Step C: WhatsApp Brochure & Full Engagement Tracking -->
+                        <div id="journey-step-3" class="journey-card rounded-2xl p-5 bg-canvas border border-borderWarm transition-all duration-500 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-[#25D366]/15 text-emerald-800 text-[10px] font-extrabold uppercase">Step 03 • WhatsApp</span>
+                                    <!-- WhatsApp Glyph -->
+                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="font-display font-bold text-sm text-ink mb-1.5">WhatsApp Brochure & View Tracking</h4>
+                                <p class="text-xs text-slateText leading-relaxed mb-3">
+                                    Official brochure, pricing sheet, and location pin sent on WhatsApp. Prospect opens and views all pages.
+                                </p>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white border border-borderWarm text-[11px] space-y-1">
+                                <div class="flex justify-between"><span class="text-slateText">Brochure Status:</span><span class="font-bold text-emerald-700">100% Viewed ✓✓</span></div>
+                                <div class="flex justify-between"><span class="text-slateText">Reply Action:</span><span class="font-bold text-ink">"Book Visit This Weekend"</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Step D: Live Leadx India Dashboard Panel Notification -->
+                        <div id="journey-step-4" class="journey-card rounded-2xl p-5 bg-goldSoft/60 border-2 border-gold transition-all duration-500 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-forest text-gold text-[10px] font-extrabold uppercase">Step 04 • Leadx Panel</span>
+                                    <i data-lucide="layout-dashboard" class="w-4 h-4 text-forest"></i>
+                                </div>
+                                <h4 class="font-display font-bold text-sm text-ink mb-1.5">Instant Hot Lead Alert</h4>
+                                <p class="text-xs text-slateText leading-relaxed mb-3">
+                                    AI Intent Score hits <strong class="text-ink">94/100</strong>. Human auditor verifies evidence and pushes the lead live to your panel.
+                                </p>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white border border-gold/40 shadow-xs text-[11px] space-y-1.5">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-extrabold text-forest">Aarav Verma</span>
+                                    <span class="px-2 py-0.5 rounded bg-emerald-600 text-white text-[9px] font-extrabold">HOT QUALIFIED</span>
+                                </div>
+                                <div class="text-slateText">Budget: <strong class="text-ink">Verified</strong> • Intent: <strong class="text-ink">Immediate</strong></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mini Live Leadx Panel Preview Strip -->
+                    <div class="rounded-2xl bg-canvas border border-borderWarm p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                        <div class="flex items-center space-x-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-forest text-gold flex items-center justify-center shrink-0">
+                                <i data-lucide="bell-ring" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center space-x-2">
+                                    <span class="text-xs font-extrabold uppercase tracking-wider text-forest">Leadx India Live Delivery Feed</span>
+                                    <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">Verified & Handed Over</span>
+                                </div>
+                                <p class="text-xs text-slateText mt-0.5">
+                                    Includes full call recording, WhatsApp engagement log, budget confirmation, and site/consultation appointment slot.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 shrink-0">
+                            <div class="px-3.5 py-2 rounded-xl bg-white border border-borderWarm text-xs">
+                                <span class="text-slateText">Intent Score:</span> <strong class="text-forest">94% (Hot)</strong>
+                            </div>
+                            <div class="px-3.5 py-2 rounded-xl bg-forest text-white text-xs font-bold">
+                                Ready for Sales Closure
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: 01 / OPERATING MODEL (CONNECTED VISUAL FLOWCHART) -->
+    <section id="operating-funnel" class="py-20 lg:py-28 bg-sand/60 border-y border-borderWarm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">01 / Operating Model</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink mt-2 mb-4">
+                    One Connected Lead Qualification Funnel
+                </h2>
+                <p class="text-slateText text-base">
+                    Leadx India orchestrates the complete top-to-mid funnel journey. Once a prospect is verified, your sales team takes full ownership of consultations, visits, and closure.
+                </p>
+            </div>
+
+            <!-- Visual Connected Flowchart -->
+            <div class="max-w-5xl mx-auto space-y-6 reveal">
+                
+                <!-- Top Row: 3 Traffic Sources with Authentic Brand Logos -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="elevated-card rounded-2xl p-5 flex items-center space-x-4">
+                    <div class="w-12 h-12 rounded-2xl bg-[#0668E1]/10 border border-[#0668E1]/20 flex items-center justify-center shrink-0">
+                        <!-- Authentic Meta Logo -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.9 6C4.2 6 2 8.2 2 11.2C2 14.3 4.2 16.5 6.8 16.5C8.5 16.5 9.8 15.6 11.4 13.1L12 12.1L12.6 13.1C14.2 15.6 15.5 16.5 17.2 16.5C19.8 16.5 22 14.3 22 11.2C22 8.2 19.8 6 17.1 6C15.3 6 13.9 7.1 12.3 9.7L12 10.2L11.7 9.7C10.1 7.1 8.7 6 6.9 6ZM6.9 8.1C7.9 8.1 8.8 8.8 10.1 10.9L10.7 11.9L10.1 12.9C8.9 14.7 8 15.4 6.8 15.4C5.2 15.4 4.1 13.8 4.1 11.2C4.1 9.2 5.3 8.1 6.9 8.1ZM17.1 8.1C18.7 8.1 19.9 9.2 19.9 11.2C19.9 13.8 18.8 15.4 17.2 15.4C16 15.4 15.1 14.7 13.9 12.9L13.3 11.9L13.9 10.9C15.2 8.8 16.1 8.1 17.1 8.1Z" fill="#0668E1"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-base text-ink">Meta Ads</h4>
+                        <p class="text-xs text-slateText">Facebook & Instagram Campaigns</p>
+                    </div>
+                </div>
+
+                <div class="elevated-card rounded-2xl p-5 flex items-center space-x-4">
+                    <div class="w-12 h-12 rounded-2xl bg-white border border-borderWarm shadow-2xs flex items-center justify-center shrink-0">
+                        <!-- Authentic Google Multi-Color G Logo -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-base text-ink">Google Ads</h4>
+                        <p class="text-xs text-slateText">High-Intent Search & Approved Formats</p>
+                    </div>
+                </div>
+
+                <div class="elevated-card rounded-2xl p-5 flex items-center space-x-4">
+                    <div class="w-12 h-12 rounded-2xl bg-goldSoft border border-gold/25 text-forest flex items-center justify-center shrink-0">
+                        <i data-lucide="layers" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-base text-ink">Other Channels</h4>
+                        <p class="text-xs text-slateText">Approved Industry Portals & Networks</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animated Downward Flow Line -->
+            <div class="h-10 relative flex justify-center">
+                <div class="w-0.5 h-full bg-gold/40 relative overflow-hidden">
+                    <div class="data-pulse"></div>
+                </div>
+            </div>
+
+            <!-- Sequential 4-Stage Processing Pipeline -->
+            <div class="space-y-4">
+                <!-- Stage 01 -->
+                <div class="elevated-card rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-start sm:items-center space-x-4">
+                        <div class="w-12 h-12 rounded-2xl bg-forest text-gold font-display font-extrabold text-sm flex items-center justify-center shrink-0">01</div>
+                        <div>
+                            <h4 class="font-display font-bold text-lg text-ink">Lead Capture & CRM Deduplication</h4>
+                            <p class="text-xs sm:text-sm text-slateText mt-0.5">Instant capture of enquiry details, campaign source, and exact timestamp while automatically flagging and filtering duplicate records.</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-10 rounded-xl bg-sand border border-borderWarm flex items-center justify-center shrink-0 self-end sm:self-center">
+                        <i data-lucide="database" class="w-5 h-5 text-forest"></i>
+                    </div>
+                </div>
+
+                <!-- Stage 02 -->
+                <div class="elevated-card rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-start sm:items-center space-x-4">
+                        <div class="w-12 h-12 rounded-2xl bg-forest text-gold font-display font-extrabold text-sm flex items-center justify-center shrink-0">02</div>
+                        <div>
+                            <h4 class="font-display font-bold text-lg text-ink">Voice Call & Project / Service Counselling</h4>
+                            <p class="text-xs sm:text-sm text-slateText mt-0.5">Trained tele-counsellors explain approved offering details, understand requirements, confirm budget alignment, purchase timeline, and genuine intent.</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-10 rounded-xl bg-goldSoft border border-gold/25 flex items-center justify-center shrink-0 self-end sm:self-center">
+                        <i data-lucide="headset" class="w-5 h-5 text-gold"></i>
+                    </div>
+                </div>
+
+                <!-- Stage 03 -->
+                <div class="elevated-card rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-start sm:items-center space-x-4">
+                        <div class="w-12 h-12 rounded-2xl bg-forest text-gold font-display font-extrabold text-sm flex items-center justify-center shrink-0">03</div>
+                        <div>
+                            <h4 class="font-display font-bold text-lg text-ink">WhatsApp Engagement & Collateral Sharing</h4>
+                            <p class="text-xs sm:text-sm text-slateText mt-0.5">Share official brochures, indicative pricing, and location pins directly on WhatsApp; execute structured follow-ups and log engagement.</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-10 rounded-xl bg-[#25D366]/15 border border-[#25D366]/30 flex items-center justify-center shrink-0 self-end sm:self-center">
+                        <!-- Authentic WhatsApp Logo -->
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.98 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Stage 04 -->
+                <div class="elevated-card rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-start sm:items-center space-x-4">
+                        <div class="w-12 h-12 rounded-2xl bg-forest text-gold font-display font-extrabold text-sm flex items-center justify-center shrink-0">04</div>
+                        <div>
+                            <h4 class="font-display font-bold text-lg text-ink">AI Filtration & Human Quality Verification</h4>
+                            <p class="text-xs sm:text-sm text-slateText mt-0.5">Proprietary AI scores purchase intent and classifies enquiries, followed by mandatory human audit of Hot Leads before handover.</p>
+                        </div>
+                    </div>
+                    <div class="w-10 h-10 rounded-xl bg-goldSoft border border-gold/25 flex items-center justify-center shrink-0 self-end sm:self-center">
+                        <i data-lucide="cpu" class="w-5 h-5 text-gold"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animated Downward Flow Line -->
+            <div class="h-10 relative flex justify-center">
+                <div class="w-0.5 h-full bg-gold/40 relative overflow-hidden">
+                    <div class="data-pulse" style="animation-delay: 0.7s;"></div>
+                </div>
+            </div>
+
+            <!-- Classification Triage Row -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="rounded-2xl p-6 bg-forest text-white shadow-lg">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="font-display font-extrabold text-base tracking-wide">HOT LEAD</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-gold text-ink text-[10px] font-extrabold uppercase">High Intent • Billable</span>
+                    </div>
+                    <p class="text-xs text-emerald-100/85">Verified budget, immediate purchase/booking timeline, and confirmed willingness to meet your sales team.</p>
+                </div>
+
+                <div class="rounded-2xl p-6 bg-goldSoft border border-gold/40 text-ink">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="font-display font-extrabold text-base tracking-wide">WARM LEAD</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-white text-ink border border-gold/30 text-[10px] font-bold uppercase">Interested • If Opted-In</span>
+                    </div>
+                    <p class="text-xs text-slateText">Genuine category interest with exploratory timeline; opted in to receive ongoing project/service updates.</p>
+                </div>
+
+                <div class="rounded-2xl p-6 bg-white border border-borderWarm text-slateText">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="font-display font-extrabold text-base tracking-wide text-ink">NON-BILLABLE</span>
+                        <span class="px-2.5 py-0.5 rounded-full bg-sand text-slateText text-[10px] font-bold uppercase">Zero Charge</span>
+                    </div>
+                    <p class="text-xs text-slateText">Invalid, unreachable, cold, opt-out, or duplicate enquiries filtered out at zero service cost to you.</p>
+                </div>
+            </div>
+
+            <!-- Stage 05: Final Handover Banner -->
+            <div class="rounded-3xl p-6 sm:p-8 bg-white border-2 border-gold shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 rounded-2xl bg-gold text-white font-display font-extrabold text-sm flex items-center justify-center shrink-0">05</div>
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Seamless CRM Handover</span>
+                        <h4 class="font-display font-bold text-xl text-ink">Qualified Lead Delivery to Your Sales Team</h4>
+                        <p class="text-xs sm:text-sm text-slateText mt-1 max-w-2xl">
+                            Delivered with complete contact details, qualification summary, stated budget/timeline, and communication evidence. Your team takes full ownership of consultations, site/clinic visits, negotiation, and closure.
+                        </p>
+                    </div>
+                </div>
+                <div class="px-4 py-2.5 rounded-xl bg-sand border border-borderWarm text-xs font-bold text-forest shrink-0">
+                    Your Team Owns 100% of Closure
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- SECTION 3: 03 / LEAD QUALIFICATION STANDARDS (INTERACTIVE) -->
+    <section id="qualification-matrix" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold">03 / Lead Qualification</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink mt-2">
+                        Quality Before Quantity
+                    </h2>
+                    <p class="text-slateText text-base mt-2 max-w-2xl">
+                        A billable lead must satisfy every agreed parameter for its tier. Toggle below to inspect our exact verification checklist.
+                    </p>
+                </div>
+
+                <!-- Interactive Category Switcher -->
+                <div class="inline-flex p-1.5 rounded-2xl bg-sand border border-borderWarm self-start">
+                    <button onclick="renderTier('hot')" id="btn-hot" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-forest text-white shadow-sm">
+                        Hot Lead Criteria
+                    </button>
+                    <button onclick="renderTier('warm')" id="btn-warm" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slateText hover:text-ink">
+                        Warm Lead Criteria
+                    </button>
+                    <button onclick="renderTier('nonbillable')" id="btn-nonbillable" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slateText hover:text-ink">
+                        Non-Billable
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dynamic Criteria Grid -->
+            <div id="tierContainer" class="elevated-card rounded-3xl p-6 sm:p-10 bg-white reveal">
+                <!-- Injected via JS -->
+            </div>
+
+            <!-- Governance Protections -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 reveal">
+                <div class="p-6 rounded-2xl bg-sand/80 border border-borderWarm flex items-start space-x-4">
+                    <div class="w-11 h-11 rounded-xl bg-white border border-borderWarm text-forest flex items-center justify-center shrink-0">
+                        <i data-lucide="file-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-base text-ink">Evidence Accompanying Every Delivery</h4>
+                        <p class="text-xs sm:text-sm text-slateText mt-1 leading-relaxed">
+                            Every lead handover includes contact details, project/campaign source, timestamp, qualification category, stated budget and timeline (where disclosed), conversation summary, and consented communication records.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-sand/80 border border-borderWarm flex items-start space-x-4">
+                    <div class="w-11 h-11 rounded-xl bg-white border border-borderWarm text-gold flex items-center justify-center shrink-0">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-base text-ink">Strict No Double-Billing Guarantee</h4>
+                        <p class="text-xs sm:text-sm text-slateText mt-1 leading-relaxed">
+                            If a previously billed Warm Lead later upgrades and qualifies as a Hot Lead after nurturing, you are never billed twice—only the incremental difference between the two agreed rates applies upon verification.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: EVERY INDUSTRY WE CATER TO -->
+    <section id="industries" class="py-20 lg:py-28 bg-sand/60 border-y border-borderWarm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">Industry-Agnostic Engine</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink mt-2 mb-4">
+                    Built for Every Business That Runs on Qualified Leads
+                </h2>
+                <p class="text-slateText text-base">
+                    From real estate townships to hospitals, beauty parlors, educational institutions, and B2B enterprises—we customize our voice counselling scripts, WhatsApp workflows, and lead pricing strictly to your business model.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+                <!-- Real Estate -->
+                <div class="elevated-card rounded-3xl p-7">
+                    <div class="w-12 h-12 rounded-2xl bg-goldSoft border border-gold/25 text-gold flex items-center justify-center mb-5">
+                        <i data-lucide="building-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Real Estate & Townships</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        Filter out casual browsers. Deliver site-visit-ready property buyers with verified budget alignment, preferred unit configuration, and near-term purchase intent.
+                    </p>
+                </div>
+
+                <!-- Hospitals & Clinics -->
+                <div class="elevated-card rounded-3xl p-7">
+                    <div class="w-12 h-12 rounded-2xl bg-goldSoft border border-gold/25 text-forest flex items-center justify-center mb-5">
+                        <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Hospitals, Clinics & Healthcare</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        Turn patient enquiries for surgeries, dental care, dermatology, fertility, or diagnostics into confirmed OPD consultations with empathetic pre-visit voice counselling.
+                    </p>
+                </div>
+
+                <!-- Beauty Parlors & Salons -->
+                <div class="elevated-card rounded-3xl p-7">
+                    <div class="w-12 h-12 rounded-2xl bg-goldSoft border border-gold/25 text-gold flex items-center justify-center mb-5">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Beauty Parlors, Salons & Aesthetics</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        Book high-ticket bridal makeovers, laser skin packages, and salon memberships by sending WhatsApp lookbooks and confirming appointment slots over voice calls.
+                    </p>
+                </div>
+
+                <!-- Education & Coaching -->
+                <div class="elevated-card rounded-3xl p-7">
+                    <div class="w-12 h-12 rounded-2xl bg-goldSoft border border-gold/25 text-forest flex items-center justify-center mb-5">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Colleges, Coaching & EdTech</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        Pre-screen student eligibility, course stream, and parent fee readiness before routing admissions prospects to your academic counseling team.
+                    </p>
+                </div>
+
+                <!-- Finance & Wealth -->
+                <div class="elevated-card rounded-3xl p-7">
+                    <div class="w-12 h-12 rounded-2xl bg-goldSoft border border-gold/25 text-gold flex items-center justify-center mb-5">
+                        <i data-lucide="landmark" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Finance, Loans & Insurance</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        Qualify applicants based on income eligibility, loan ticket size, and documentation readiness so your relationship managers close faster.
+                    </p>
+                </div>
+
+                <!-- B2B, Automobiles & Custom Services -->
+                <div class="elevated-card rounded-3xl p-7">
+                    <div class="w-12 h-12 rounded-2xl bg-goldSoft border border-gold/25 text-forest flex items-center justify-center mb-5">
+                        <i data-lucide="briefcase-business" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Automobiles, Solar & B2B Services</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        From showroom test-drives to commercial solar installations, interior design, and franchise leads—any vertical needing verified buyers thrives on Leadx India.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: COMMERCIAL TRANSPARENCY, RESPONSIBILITIES & 30-DAY PILOT -->
+    <section id="partnership-terms" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">02, 04 & 05 / Governance & Commercial Framework</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink mt-2 mb-4">
+                    Transparent Partnership Architecture
+                </h2>
+                <p class="text-slateText text-base">
+                    Aligned incentives, clear division of responsibilities, and a structured 30-day pilot to establish verified benchmarks.
+                </p>
+            </div>
+
+            <!-- Commercial Structure Cards (Zero Rupee Pricing) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14 reveal">
+                <div class="elevated-card rounded-3xl p-7 border-t-4 border-t-forest">
+                    <div class="w-11 h-11 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-4">
+                        <i data-lucide="badge-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Zero Monthly Service Fee</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        We charge no fixed monthly agency retainer and 0% sales commission. You fund your approved direct media spend, and Leadx India earns strictly when qualified leads are delivered.
+                    </p>
+                </div>
+
+                <div class="elevated-card rounded-3xl p-7 border-t-4 border-t-gold">
+                    <div class="w-11 h-11 rounded-xl bg-goldSoft text-gold flex items-center justify-center mb-4">
+                        <i data-lucide="settings-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Customized One-Time Setup</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        A tailored one-time setup investment covers your dedicated CRM pipeline, AI scoring calibration, voice agent scripting, and WhatsApp automation—scoped to your exact requirements.
+                    </p>
+                </div>
+
+                <div class="elevated-card rounded-3xl p-7 border-t-4 border-t-ink">
+                    <div class="w-11 h-11 rounded-xl bg-sand text-ink flex items-center justify-center mb-4">
+                        <i data-lucide="scale" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-ink mb-2">Business-Calibrated Lead Fee</h3>
+                    <p class="text-xs sm:text-sm text-slateText leading-relaxed">
+                        Per-qualified-lead commercials are structured fairly around your specific industry, ticket value, and qualification depth—with 7-day dispute protection on invalid records.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Division of Responsibilities -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14 reveal">
+                <!-- Leadx India -->
+                <div class="elevated-card rounded-3xl p-7 sm:p-8 bg-white">
+                    <div class="flex items-center space-x-3.5 pb-4 mb-6 border-b border-borderWarm">
+                        <div class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7 6L16 16L7 26H11.5L18.25 18.5L25 26H29.5L20.5 16L29.5 6H25L18.25 13.5L11.5 6H7Z" fill="currentColor"/>
+                                <path d="M5 10L10.5 16L5 22" stroke="#B58938" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-ink">Leadx India Responsibilities</h3>
+                            <p class="text-xs text-forest font-medium">Campaigns, Tech, Voice & Quality Assurance</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3.5 text-sm text-slateText">
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Campaign Management:</strong> Strategy, audience targeting, setup, continuous optimization, and monitoring.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Creative Execution:</strong> High-converting ad copy and standard digital performance creatives.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Voice & WhatsApp:</strong> Agent configuration, tele-counselling, automated follow-ups, and engagement tracking.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Technology & CRM:</strong> Lead tracking, AI intent scoring, deduplication, and platform operations.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-forest shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Quality & Reporting:</strong> Qualification audit, verified handover evidence, and transparent media/quality reporting.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Client Partner -->
+                <div class="elevated-card rounded-3xl p-7 sm:p-8 bg-white">
+                    <div class="flex items-center space-x-3 pb-4 mb-6 border-b border-borderWarm">
+                        <div class="w-10 h-10 rounded-xl bg-goldSoft text-gold font-display font-bold flex items-center justify-center">
+                            <i data-lucide="briefcase" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-ink">Client Partner Responsibilities</h3>
+                            <p class="text-xs text-slateText">Media Funding, Brand Assets & Sales Closure</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-3.5 text-sm text-slateText">
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Advertising Investment:</strong> Fund 100% of the pre-approved direct media budget prior to campaign launch.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Business Information:</strong> Provide current approved pricing, inventory/services, brochures, and authorizations.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Approvals & Coordination:</strong> Approve creatives, messaging scripts, channel plans, and nominate a single point of contact.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Sales Operations:</strong> Promptly contact delivered prospects, arrange visits/consultations, and manage closures.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-1"></i>
+                            <span><strong class="text-ink">Feedback & Governance:</strong> Share lead conversion outcomes, flag verified disputes within 7 days, and settle accepted lead invoices.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5-Step 30-Day Pilot Governance Strip -->
+            <div class="rounded-3xl bg-forest text-white p-7 sm:p-10 shadow-xl reveal">
+                <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold">30-Day Structured Pilot Roadmap</span>
+                        <h3 class="font-display font-bold text-2xl mt-1">Visibility & Accountability at Every Stage</h3>
+                    </div>
+                    <span class="px-3.5 py-1.5 rounded-full bg-white/10 text-xs font-semibold text-emerald-200 self-start">
+                        Weekly Billing • 7-Day Dispute Window
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-xs font-extrabold text-gold mb-1">01. ONBOARDING</div>
+                        <p class="text-xs text-slate-200 leading-relaxed">Confirm project/service details, target audience, approved claims, budget, and qualification criteria.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-xs font-extrabold text-gold mb-1">02. SETUP & APPROVAL</div>
+                        <p class="text-xs text-slate-200 leading-relaxed">Configure tracking, CRM, voice agent, and WhatsApp flows; secure creative approval.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-xs font-extrabold text-gold mb-1">03. LAUNCH & OPTIMISE</div>
+                        <p class="text-xs text-slate-200 leading-relaxed">Run campaigns across agreed channels, test creatives, and monitor enquiry quality daily.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                        <div class="text-xs font-extrabold text-gold mb-1">04. HANDOVER & FEEDBACK</div>
+                        <p class="text-xs text-slate-200 leading-relaxed">Deliver accepted leads with evidence, collect sales feedback, and resolve any classification queries.</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/10 border border-gold/40">
+                        <div class="text-xs font-extrabold text-gold mb-1">05. PILOT REVIEW</div>
+                        <p class="text-xs text-slate-200 leading-relaxed">Review cost per enquiry, qualification rates, accepted lead volume, and next-month scaling plan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: SMTP-READY CLIENT INQUIRY & PARTNERSHIP FORM -->
+    <section id="contact-form" class="py-20 lg:py-28 bg-sand border-t border-borderWarm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="elevated-card rounded-3xl overflow-hidden bg-white grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- Left Form Info Column -->
+                <div class="lg:col-span-5 bg-forest text-white p-8 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-gold text-[11px] font-bold uppercase tracking-wider mb-4">
+                            Start Your 30-Day Pilot
+                        </span>
+                        <h2 class="font-display font-extrabold text-2xl sm:text-3xl leading-tight mb-4">
+                            Let’s Build Your Qualified Lead Pipeline
+                        </h2>
+                        <p class="text-sm text-emerald-100/80 leading-relaxed mb-8">
+                            Share your business details below. Our strategy team at <strong class="text-white">Appshree Ventures Pvt. Ltd.</strong> will prepare a customized funnel blueprint and qualification matrix for your industry.
+                        </p>
+
+                        <div class="space-y-4 text-xs sm:text-sm">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-gold shrink-0">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                </div>
+                                <span>No Monthly Agency Retainer</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-gold shrink-0">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                </div>
+                                <span>Custom Voice + WhatsApp + AI Setup</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-gold shrink-0">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                </div>
+                                <span>Pay Only for Verified Qualified Leads</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-8 mt-8 border-t border-white/10 text-xs text-emerald-200/70">
+                        <p class="font-semibold text-white">Leadx India</p>
+                        <p>A Product of Appshree Ventures Pvt. Ltd.</p>
+                    </div>
+                </div>
+
+                <!-- Right Interactive SMTP-Ready Form -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <form id="leadxInquiryForm" action="/api/lead" method="POST" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                        <!-- Honeypot field: hidden from humans, bots fill it -->
+                        <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="e.g., Rajesh Sharma"
+                                    class="w-full px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-sm text-ink focus:outline-none focus:border-forest focus:bg-white transition-all">
+                            </div>
+                            <div>
+                                <label for="companyName" class="block text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Company / Brand Name *</label>
+                                <input type="text" id="companyName" name="companyName" required placeholder="e.g., Apex Healthcare / Realty"
+                                    class="w-full px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-sm text-ink focus:outline-none focus:border-forest focus:bg-white transition-all">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="workEmail" class="block text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Work Email ID *</label>
+                                <input type="email" id="workEmail" name="workEmail" required placeholder="name@company.com"
+                                    class="w-full px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-sm text-ink focus:outline-none focus:border-forest focus:bg-white transition-all">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Phone / WhatsApp Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+91 98765 43210"
+                                    class="w-full px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-sm text-ink focus:outline-none focus:border-forest focus:bg-white transition-all">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="industry" class="block text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Industry Vertical *</label>
+                                <select id="industry" name="industry" required
+                                    class="w-full px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-sm text-ink focus:outline-none focus:border-forest focus:bg-white transition-all">
+                                    <option value="Real Estate & Townships">Real Estate & Townships</option>
+                                    <option value="Hospitals, Clinics & Healthcare">Hospitals, Clinics & Healthcare</option>
+                                    <option value="Beauty Parlors, Salons & Aesthetics">Beauty Parlors, Salons & Aesthetics</option>
+                                    <option value="Education, Universities & EdTech">Education, Universities & EdTech</option>
+                                    <option value="Finance, Loans & Insurance">Finance, Loans & Insurance</option>
+                                    <option value="Automobiles, Solar & B2B">Automobiles, Solar & B2B Services</option>
+                                    <option value="Other Industry">Other High-Ticket Industry</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="leadTier" class="block text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Preferred Lead Plan</label>
+                                <select id="leadTier" name="leadTier"
+                                    class="w-full px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-sm text-ink focus:outline-none focus:border-forest focus:bg-white transition-all">
+                                    <option value="Hot Leads Only">Hot Leads Only (High Intent)</option>
+                                    <option value="Hot + Warm Leads">Hot + Warm Leads (Full Funnel)</option>
+                                    <option value="Need Strategy Consultation">Need Strategy Consultation</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="requirements" class="block text-xs font-bold uppercase tracking-wider text-ink mb-1.5">Target City & Campaign Requirements</label>
+                            <textarea id="requirements" name="requirements" rows="3" placeholder="Tell us about your target city, offering, and monthly qualified lead expectations..."
+                                class="w-full px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-sm text-ink focus:outline-none focus:border-forest focus:bg-white transition-all"></textarea>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="w-full py-4 rounded-xl bg-forest hover:bg-ink text-white font-display font-bold text-sm sm:text-base shadow-lg shadow-forest/15 transition-all flex items-center justify-center space-x-2">
+                            <span>Submit Partnership Request</span>
+                            <i data-lucide="send" class="w-4 h-4 text-gold"></i>
+                        </button>
+
+                        <!-- Status Feedback Box (Replaces alert) -->
+                        <div id="formStatusBox" class="hidden rounded-2xl p-4 text-xs sm:text-sm"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-borderWarm py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 rounded-xl bg-forest text-white flex items-center justify-center">
+                    <svg class="w-5 h-5" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 6L16 16L7 26H11.5L18.25 18.5L25 26H29.5L20.5 16L29.5 6H25L18.25 13.5L11.5 6H7Z" fill="currentColor"/>
+                        <path d="M5 10L10.5 16L5 22" stroke="#B58938" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-display font-bold text-sm text-ink">LEADX <span class="text-gold">INDIA</span></span>
+                    <span class="block text-xs text-slateText">A Product of <strong class="text-ink">Appshree Ventures Pvt. Ltd.</strong></span>
+                </div>
+            </div>
+            <div class="text-xs text-slateText text-center sm:text-right">
+                Performance-Based Qualified Lead Generation & Management Architecture • © 2026 Appshree Ventures Pvt. Ltd.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT INTERACTIVITY & SMTP HOOK -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Scroll Reveal Observer
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Interactive Sales Bandwidth Simulator
+        const slider = document.getElementById('enquirySlider');
+        const enquiryVal = document.getElementById('enquiryVal');
+        const junkFiltered = document.getElementById('junkFiltered');
+        const hoursSaved = document.getElementById('hoursSaved');
+        const qualifiedPipeline = document.getElementById('qualifiedPipeline');
+
+        if (slider) {
+            slider.addEventListener('input', (e) => {
+                const total = parseInt(e.target.value, 10);
+                const junk = Math.round(total * 0.65);
+                const qualified = total - junk;
+                const savedHours = Math.round(junk * 0.33); // ~20 mins wasted per junk/unverified lead
+
+                enquiryVal.textContent = `${total.toLocaleString()} Enquiries`;
+                junkFiltered.textContent = junk.toLocaleString();
+                hoursSaved.textContent = `${savedHours.toLocaleString()} Hrs`;
+                qualifiedPipeline.textContent = `${qualified.toLocaleString()} Leads`;
+            });
+        }
+
+        // Interactive Lead Qualification Tier Switcher
+        const tierData = {
+            hot: {
+                tag: 'HIGH PURCHASE INTENT • BILLABLE',
+                tagStyle: 'bg-forest text-white',
+                heading: 'HOT LEAD — Sales-Ready Opportunity',
+                sub: 'Passes automated AI intent scoring plus mandatory human review before handover to your sales team.',
+                items: [
+                    { icon: 'phone-call', title: 'Valid & Reachable Contact', desc: 'Verified mobile number with a completed, meaningful two-way voice conversation.' },
+                    { icon: 'check-circle-2', title: 'Confirmed Offering Interest', desc: 'Explicit interest in your project, medical treatment, salon package, or service.' },
+                    { icon: 'wallet', title: 'Pricing & Budget Alignment', desc: 'Prospect is aware of indicative pricing and their budget aligns with available offerings.' },
+                    { icon: 'calendar-check', title: 'Near-Term Purchase Timeline', desc: 'Intended purchase, booking, or onboarding within an immediate window (e.g., 90 days).' },
+                    { icon: 'user-check', title: 'Visit / Consultation Ready', desc: 'Explicitly willing to speak with your sales team or schedule a site/clinic/studio visit.' },
+                    { icon: 'shield-check', title: 'Human Quality Audit Passed', desc: 'Every Hot Lead undergoes mandatory manual verification of call & WhatsApp logs before handover.' }
+                ]
+            },
+            warm: {
+                tag: 'GENUINE INTEREST • BILLABLE ONLY IF OPTED-IN',
+                tagStyle: 'bg-goldSoft text-ink border border-gold/40',
+                heading: 'WARM LEAD — Mid-Term Nurturing Pipeline',
+                sub: 'Billed only if you opt into the Warm Lead tier. Never double-billed if upgraded to Hot later.',
+                items: [
+                    { icon: 'phone-call', title: 'Valid & Reachable Contact', desc: 'Verified contact number with an introductory tele-counselling conversation completed.' },
+                    { icon: 'sparkles', title: 'Genuine Category Interest', desc: 'Prospect engaged with shared WhatsApp brochures and confirmed genuine interest.' },
+                    { icon: 'info', title: 'Indicative Pricing Awareness', desc: 'Informed of starting price brackets with no immediate budget mismatch.' },
+                    { icon: 'compass', title: 'Exploratory Timeline', desc: 'Exact purchase date or budget allocation is still being finalized by the prospect.' },
+                    { icon: 'message-square-plus', title: 'Explicit Opt-In Consent', desc: 'Prospect agreed to receive further project/service updates and follow-ups.' },
+                    { icon: 'repeat', title: 'Zero Double-Billing Upgrade', desc: 'If nurtured into a Hot Lead later, you only pay the incremental difference—never twice.' }
+                ]
+            },
+            nonbillable: {
+                tag: 'ZERO SERVICE FEE • AUTOMATICALLY BLOCKED',
+                tagStyle: 'bg-sand text-slateText border border-borderWarm',
+                heading: 'NON-BILLABLE — Cold, Invalid or Duplicate',
+                sub: 'Absorbed 100% by Leadx India. Filtered out so your sales team never wastes time dialing them.',
+                items: [
+                    { icon: 'phone-off', title: 'Unreachable / Wrong Numbers', desc: 'Switched-off, non-existent, invalid, or repeatedly unanswered numbers.' },
+                    { icon: 'copy-x', title: 'Duplicate Records', desc: 'Repeat submissions from a prospect already captured in your active campaign CRM.' },
+                    { icon: 'ban', title: 'No Meaningful Intent', desc: 'Accidental form clicks, job seekers, spam entries, or irrelevant queries.' },
+                    { icon: 'user-x', title: 'Opt-Outs & Refusals', desc: 'Prospects who decline further communication during voice or WhatsApp verification.' },
+                    { icon: 'shield-alert', title: 'Unmet Qualification Criteria', desc: 'Any enquiry failing to satisfy the mutually agreed Hot or Warm checklist.' },
+                    { icon: 'file-warning', title: '7-Day Dispute Credit Protection', desc: 'Any verified anomaly reported within 7 days is credited or replaced at zero cost.' }
+                ]
+            }
+        };
+
+        function renderTier(tier) {
+            const data = tierData[tier];
+            const container = document.getElementById('tierContainer');
+
+            // Update Button States
+            ['hot', 'warm', 'nonbillable'].forEach(key => {
+                const btn = document.getElementById(`btn-${key}`);
+                if (key === tier) {
+                    btn.className = 'px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-forest text-white shadow-sm';
+                } else {
+                    btn.className = 'px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slateText hover:text-ink';
+                }
+            });
+
+            container.innerHTML = `
+                <div class="mb-8">
+                    <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider ${data.tagStyle} mb-3">
+                        ${data.tag}
+                    </span>
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-ink">${data.heading}</h3>
+                    <p class="text-sm text-slateText mt-1">${data.sub}</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    ${data.items.map(item => `
+                        <div class="p-5 rounded-2xl bg-canvas border border-borderWarm">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-borderWarm text-forest flex items-center justify-center mb-3 shadow-xs">
+                                <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-sm text-ink mb-1">${item.title}</h4>
+                            <p class="text-xs text-slateText leading-relaxed">${item.desc}</p>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        // Load default tier
+        renderTier('hot');
+
+        // Fullscreen Toggle for Live Client Presentations
+        function toggleFullScreen() {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen().catch(() => {});
+            } else if (document.exitFullscreen) {
+                document.exitFullscreen();
+            }
+        }
+
+        // Interactive Dummy Call Audio Player (Supports real MP3 src OR built-in Web Audio simulation)
+        let isAudioPlaying = false;
+        let audioInterval = null;
+        let audioSeconds = 0;
+        let audioCtx = null;
+        let chimeTimer = null;
+
+        function toggleCallAudio() {
+            const audioEl = document.getElementById('dummyCallAudio');
+            const playLabel = document.getElementById('audioPlayLabel');
+            const timerEl = document.getElementById('audioTimer');
+            const bars = document.querySelectorAll('#waveformBars span');
+
+            if (isAudioPlaying) {
+                isAudioPlaying = false;
+                clearInterval(audioInterval);
+                clearInterval(chimeTimer);
+                if (audioEl.src) audioEl.pause();
+                playLabel.textContent = 'Play Call Sample';
+                bars.forEach((b, idx) => {
+                    b.style.height = idx % 2 === 0 ? '10px' : '16px';
+                });
+                return;
+            }
+
+            isAudioPlaying = true;
+            audioSeconds = 0;
+            playLabel.textContent = 'Playing Call...';
+
+            // If developer attached a real MP3 file to #dummyCallAudio, play it
+            if (audioEl.getAttribute('src')) {
+                audioEl.currentTime = 0;
+                audioEl.play().catch(() => {});
+            } else {
+                // Built-in soft conversational tone cadence so live pitch demo works out-of-the-box
+                try {
+                    audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+                    const playTone = (freq, dur) => {
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'sine';
+                        osc.frequency.value = freq;
+                        gain.gain.setValueAtTime(0.03, audioCtx.currentTime);
+                        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start();
+                        osc.stop(audioCtx.currentTime + dur);
+                    };
+                    playTone(523.25, 0.25);
+                    chimeTimer = setInterval(() => {
+                        if (!isAudioPlaying) return;
+                        playTone(audioSeconds % 2 === 0 ? 440 : 523.25, 0.18);
+                    }, 1200);
+                } catch (e) {}
+            }
+
+            audioInterval = setInterval(() => {
+                audioSeconds++;
+                const secStr = audioSeconds < 10 ? `0${audioSeconds}` : `${audioSeconds}`;
+                timerEl.textContent = `00:${secStr} / 00:18`;
+
+                // Animate waveform bars
+                bars.forEach(bar => {
+                    const randomH = Math.floor(Math.random() * 16) + 4;
+                    bar.style.height = `${randomH}px`;
+                });
+
+                if (audioSeconds >= 18) {
+                    toggleCallAudio();
+                    timerEl.textContent = '00:18 / 00:18';
+                }
+            }, 1000);
+        }
+
+        // Sequential Step Highlighter for Live Journey Walkthrough
+        function replayJourneyHighlight() {
+            const steps = [1, 2, 3, 4];
+            steps.forEach((step, index) => {
+                const el = document.getElementById(`journey-step-${step}`);
+                el.classList.remove('ring-2', 'ring-gold', 'scale-[1.02]', 'shadow-lg');
+                setTimeout(() => {
+                    el.classList.add('ring-2', 'ring-gold', 'scale-[1.02]', 'shadow-lg');
+                    setTimeout(() => {
+                        if (step !== 4) {
+                            el.classList.remove('ring-2', 'ring-gold', 'scale-[1.02]', 'shadow-lg');
+                        }
+                    }, 900);
+                }, index * 650);
+            });
+        }
+
+        // SMTP-Ready Form Submission Handler
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const submitBtn = document.getElementById('submitBtn');
+            const statusBox = document.getElementById('formStatusBox');
+            
+            const formData = new FormData(form);
+            const payload = Object.fromEntries(formData.entries());
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span>Sending Inquiry...</span>`;
+
+            try {
+                // Developer Integration Point:
+                // Replace '/api/send-smtp-email' with your SMTP server endpoint (Node.js/Nodemailer, PHP SMTP, Python Flask/FastAPI, etc.)
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (response.ok) {
+                    showFormMessage('success', `Thank you, ${payload.fullName}! Your partnership inquiry for ${payload.industry} has been received. Our strategy team will connect shortly.`);
+                    form.reset();
+                } else {
+                    showFormMessage('info', 'Sorry, we could not submit your request right now. Please try again in a minute or WhatsApp us directly.');
+                }
+            } catch (err) {
+                showFormMessage('info', 'Network error. Please check your connection and try again.');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<span>Submit Partnership Request</span><i data-lucide="send" class="w-4 h-4 text-gold"></i>`;
+                lucide.createIcons();
+            }
+        }
+
+        function showFormMessage(type, message) {
+            const statusBox = document.getElementById('formStatusBox');
+            statusBox.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'border-emerald-200', 'bg-goldSoft', 'text-ink', 'border-gold/40');
+            
+            if (type === 'success') {
+                statusBox.classList.add('bg-emerald-50', 'text-emerald-900', 'border', 'border-emerald-200');
+            } else {
+                statusBox.classList.add('bg-goldSoft', 'text-ink', 'border', 'border-gold/40');
+            }
+            statusBox.textContent = message;
+        }
+    </script>
+</body>
+</html>
