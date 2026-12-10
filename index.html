@@ -817,7 +817,7 @@
                 </div>
 
                 <div class="lg:col-span-7 p-6 sm:p-10">
-                    <form id="leadxInquiryForm" action="/api/lead.php" method="POST" onsubmit="handleFormSubmit(event)" class="space-y-5" novalidate>
+                    <form id="leadxInquiryForm" action="/api/lead" method="POST" onsubmit="handleFormSubmit(event)" class="space-y-5" novalidate>
                         <!-- Honeypot field: hidden from people, bots fill it. Must stay named "website". -->
                         <div class="hp-field" aria-hidden="true">
                             <label for="website">Leave this field empty</label>
@@ -1235,7 +1235,7 @@
             });
         }
 
-        // ---------- Form submission (POSTs JSON to /api/lead.php) ----------
+        // ---------- Form submission (POSTs JSON to /api/lead, handled by server.js) ----------
         async function handleFormSubmit(event) {
             event.preventDefault();
             var form = event.target;
@@ -1260,12 +1260,14 @@
                     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                     body: JSON.stringify(payload)
                 });
+                var result = {};
+                try { result = await response.json(); } catch (e) {}
 
                 if (response.ok) {
                     showFormMessage('success', 'Thank you, ' + payload.fullName + '! Your partnership inquiry for ' + payload.industry + ' has been received. Our strategy team will connect shortly.');
                     form.reset();
                 } else {
-                    showFormMessage('info', 'Sorry, we could not submit your request right now. Please try again in a minute or WhatsApp us directly.');
+                    showFormMessage('info', result.error || 'Sorry, we could not submit your request right now. Please try again in a minute or WhatsApp us directly.');
                 }
             } catch (err) {
                 showFormMessage('info', 'Network error. Please check your connection and try again.');
