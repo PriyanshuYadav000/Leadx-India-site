@@ -1,12 +1,13 @@
 {
-  "name": "leadx-india",
+  "name": "leadx-india-site",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
+  "description": "Leadx India marketing site (static, deployed to Hostinger from main)",
   "scripts": {
-    "dev": "vercel dev"
+    "build:css": "tailwindcss -c tailwind.config.js -i ./src/input.css -o ./assets/css/style.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i ./src/input.css -o ./assets/css/style.css --watch"
   },
-  "dependencies": {
-    "nodemailer": "^6.9.14"
+  "devDependencies": {
+    "tailwindcss": "3.4.19"
   }
 }

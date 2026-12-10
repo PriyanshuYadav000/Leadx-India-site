@@ -1,0 +1,157 @@
+/*
+ * Leadx India — Tailwind source.
+ * Edit this file or tailwind.config.js, then run `npm run build:css`
+ * to regenerate assets/css/style.css (the file the live site loads).
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem; /* keeps anchored headings clear of the sticky nav */
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    overflow-x: hidden;
+  }
+  :focus-visible {
+    outline: 2px solid theme('colors.goldDeep');
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .on-dark :focus-visible {
+    outline-color: theme('colors.goldLight');
+  }
+  ::selection {
+    background: rgba(181, 137, 56, 0.25);
+  }
+}
+
+@layer components {
+  /* Layout */
+  .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-6 lg:px-8; }
+  .section { @apply py-16 sm:py-20 lg:py-24; }
+  .section-alt { @apply bg-sand/60 border-y border-borderWarm; }
+  .section-head { @apply max-w-3xl mb-10 sm:mb-14; }
+  .section-head-center { @apply max-w-3xl mx-auto text-center mb-10 sm:mb-14; }
+
+  /* Typography */
+  .eyebrow { @apply inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-goldDeep; }
+  .eyebrow-num { @apply font-display; }
+  .h2 { @apply font-display font-extrabold text-[1.75rem] leading-tight sm:text-4xl text-ink tracking-tight mt-3; }
+  .h3 { @apply font-display font-bold text-lg text-ink; }
+  .lead { @apply text-base sm:text-lg text-slateText leading-relaxed mt-4; }
+  .body { @apply text-sm sm:text-[0.9375rem] text-slateText leading-relaxed; }
+
+  /* Cards */
+  .card {
+    @apply bg-white border border-borderWarm rounded-2xl shadow-card;
+    transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s cubic-bezier(.22,1,.36,1), border-color .3s ease;
+  }
+  .card-hover:hover { @apply shadow-lift border-gold/60; transform: translateY(-3px); }
+  .card-pad { @apply p-6 sm:p-8; }
+
+  /* Icon tiles: one size system (tile 44px, icon 20px) */
+  .icon-tile { @apply w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-goldSoft text-forest border border-gold/20; }
+  .icon-tile-dark { @apply w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-forest text-goldLight; }
+  .icon { @apply w-5 h-5; }
+
+  /* Buttons */
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl font-semibold text-sm transition-colors duration-200 min-h-[44px] px-5 py-3; }
+  .btn-lg { @apply text-base px-6 py-3.5 min-h-[52px]; }
+  .btn-primary { @apply btn bg-forest text-white hover:bg-ink shadow-sm; }
+  .btn-secondary { @apply btn bg-white text-ink border border-borderWarm hover:border-gold; }
+  .btn-gold { @apply btn bg-gold text-ink hover:bg-goldLight; }
+  .btn-ghost-dark { @apply btn bg-white/10 text-white border border-white/20 hover:bg-white/20; }
+  .btn-whatsapp { @apply btn bg-whatsapp text-ink hover:brightness-95; }
+
+  /* Forms */
+  .field-label { @apply block text-sm font-semibold text-ink mb-1.5; }
+  .field {
+    @apply w-full min-h-[48px] px-4 py-3 rounded-xl bg-canvas border border-borderWarm text-base text-ink placeholder:text-slateText/70 transition-colors;
+  }
+  .field:focus { @apply outline-none border-forest bg-white ring-2 ring-forest/20; }
+
+  /* Nav */
+  .nav-link { @apply text-sm font-medium text-slateText hover:text-ink transition-colors py-2 whitespace-nowrap; }
+  .mobile-link { @apply block px-2 py-3.5 text-base font-semibold text-ink border-b border-borderWarm; }
+
+  /* Tabs */
+  .tab { @apply px-4 sm:px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors min-h-[44px] text-slateText hover:text-ink; }
+  .tab[aria-selected="true"] { @apply bg-forest text-white shadow-sm hover:text-white; }
+
+  /* FAQ */
+  .faq-item summary { list-style: none; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item[open] .faq-chevron { transform: rotate(180deg); }
+}
+
+/* Subtle architectural grid used in the hero */
+.bg-architectural {
+  background-image:
+    linear-gradient(to right, rgba(20,27,24,.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20,27,24,.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Scroll reveal: content is only hidden once JS has confirmed it can reveal it
+   (the <html> element gets the "js" class from an inline script in <head>). */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1);
+}
+.js .reveal.active { opacity: 1; transform: none; }
+
+/* Animated packet travelling down a connector line */
+@keyframes travelDown {
+  0% { top: 0%; opacity: 0; }
+  20%, 80% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+.data-pulse {
+  position: absolute; left: 50%; transform: translateX(-50%);
+  width: 8px; height: 8px; border-radius: 9999px;
+  background: #B58938; box-shadow: 0 0 10px #B58938;
+  animation: travelDown 2.2s infinite ease-in-out;
+}
+
+/* Journey highlight (Simulate Live Flow) */
+.journey-card { transition: box-shadow .4s ease, transform .4s ease, border-color .4s ease; }
+.journey-card.is-active { border-color: #B58938; box-shadow: 0 0 0 2px #B58938, 0 16px 32px -16px rgba(20,27,24,.25); transform: scale(1.02); }
+
+/* Waveform bars */
+#waveformBars span { transition: height .25s ease; }
+
+/* Range slider */
+input[type=range] { -webkit-appearance: none; appearance: none; background: transparent; height: 28px; }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; background: #E5DFD5; border-radius: 999px; }
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; height: 22px; width: 22px; border-radius: 50%;
+  background: #1B3B2B; border: 3px solid #B58938; margin-top: -8px; cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,.2);
+}
+input[type=range]::-moz-range-track { height: 6px; background: #E5DFD5; border-radius: 999px; }
+input[type=range]::-moz-range-thumb {
+  height: 16px; width: 16px; border-radius: 50%; background: #1B3B2B;
+  border: 3px solid #B58938; cursor: pointer;
+}
+
+/* Visually hidden (honeypot + screen-reader-only helpers) */
+.hp-field { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+  .data-pulse { display: none; }
+  .js .reveal { opacity: 1; transform: none; }
+  .journey-card.is-active, .card-hover:hover { transform: none; }
+}
