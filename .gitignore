@@ -1,11 +1,6 @@
 node_modules/
-.DS_Store
 .env
-.env.local
-leadx-config.php
-leadx-config.php
-.env
-.env.local
-node_modules/
+.env.*
+!.env.example
 .vscode/
 .DS_Store

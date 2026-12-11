@@ -1,7 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 // Leadx India theme. Rebuild the CSS after editing: `npm run build:css`
 module.exports = {
-  content: ['./index.html'],
+  content: ['./public/index.html'],
   theme: {
     extend: {
       fontFamily: {
